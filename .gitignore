@@ -1,0 +1,6 @@
+data/raw/
+__pycache__/
+CLAUDE.local.md
+.venv/
+.DS_Store
+*.egg-info/
